@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Pack Dashboard | Paws & Claws</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-area"><i class="fa-solid fa-shield-dog"></i> <h2>Paws & Claws Core</h2></a>
+        <nav>
+            <ul class="nav-menu">
+                <li class="active"><a href="index.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+                <li><a href="profiles.html"><i class="fa-solid fa-address-book"></i> Profiles</a></li>
+                <li><a href="bookings.html"><i class="fa-solid fa-calendar-check"></i> Bookings</a></li>
+                <li><a href="records.html"><i class="fa-solid fa-file-medical"></i> Clinical Records</a></li>
+                <li><a href="grooming.html"><i class="fa-solid fa-sparkles"></i> Spa Services</a></li>
+                <li><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i> Supply Shop</a></li>
+                <li><a href="support.html"><i class="fa-solid fa-headset"></i> Support</a></li>
+            </ul>
+        </nav>
+        <div class="profile-badge">
+            <i class="fa-regular fa-bell" style="font-size:1.25rem; color:var(--text-secondary); cursor:pointer;"></i>
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Admin Pic">
+            <span>Rithi</span>
+        </div>
+    </header>
+
+    <main class="container fade-in">
+        
+        <!-- Welcome System Banner & Announcement Box -->
+        <div class="hero-banner">
+            <div class="hero-text">
+                <h1>Active Pack Analytics Engine 🚀</h1>
+                <p>Welcome back, Administrator Rithi! Core systems are operational. All hardware tracking nodes, local telemetry modules, diagnostic clinical databases, and automated scheduling slots are fully synchronized with the regional emergency server network. Review the multi-layered metrics stack below to manage today's incoming household check-ins.</p>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap;">
+                    <a href="bookings.html" class="action-btn btn-solid" style="max-width: 220px;"><i class="fa-solid fa-plus"></i> Dispatch New Booking</a>
+                    <a href="records.html" class="action-btn btn-outline" style="max-width: 220px; background: rgba(255,255,255,0.1); border: 1px solid #fff; color:#fff; text-align:center; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-size: 0.9rem;"><i class="fa-solid fa-file-shield"></i> Run Core System Audit</a>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=600" alt="Golden Retriever Dashboard Hero" class="hero-img">
+        </div>
+
+        <!-- System Broadcasting Banner Notifications -->
+        <div class="alert-banner-system" style="background: #e0f2fe; border-left: 5px solid #0284c7; padding: 1rem; margin: 1.5rem 0; border-radius: 4px; display: flex; align-items: center; gap: 1rem;">
+            <i class="fa-solid fa-circle-info" style="color: #0284c7; font-size: 1.5rem;"></i>
+            <p style="color: #0369a1; margin: 0; font-size: 0.95rem;"><strong>System Status Update:</strong> Automated cloud backups concluded successfully at 02:00 PM. Regional veterinary triage networks are currently operating at standard green-band latency.</p>
+        </div>
+
+        <!-- Quick Terminal Action Console Panels -->
+        <h3 style="margin: 2rem 0 1rem 0;">Command & Control Shortcuts</h3>
+        <div class="layout-4" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2.5rem;">
+            <div class="shortcut-box" style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;">
+                <i class="fa-solid fa-notes-medical" style="font-size: 2rem; color: #ef4444; margin-bottom: 0.5rem;"></i>
+                <h5 style="margin: 0.25rem 0;">New Medical File</h5>
+                <small style="color: var(--text-secondary); display:block; margin-bottom:0.75rem;">Generate diagnostic chart</small>
+                <a href="records.html" style="font-size:0.85rem; color:#0284c7; font-weight:bold; text-decoration:none;">Initialize →</a>
+            </div>
+            <div class="shortcut-box" style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;">
+                <i class="fa-solid fa-soap" style="font-size: 2rem; color: #ec4899; margin-bottom: 0.5rem;"></i>
+                <h5 style="margin: 0.25rem 0;">Spa Assignment</h5>
+                <small style="color: var(--text-secondary); display:block; margin-bottom:0.75rem;">Route pet to hydro-station</small>
+                <a href="grooming.html" style="font-size:0.85rem; color:#0284c7; font-weight:bold; text-decoration:none;">Assign Bay →</a>
+            </div>
+            <div class="shortcut-box" style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;">
+                <i class="fa-solid fa-boxes-stacked" style="font-size: 2rem; color: #f59e0b; margin-bottom: 0.5rem;"></i>
+                <h5 style="margin: 0.25rem 0;">Supply Inventory</h5>
+                <small style="color: var(--text-secondary); display:block; margin-bottom:0.75rem;">Check active clinic stock</small>
+                <a href="shop.html" style="font-size:0.85rem; color:#0284c7; font-weight:bold; text-decoration:none;">Open Shop →</a>
+            </div>
+            <div class="shortcut-box" style="background: #fff; padding: 1.25rem; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;">
+                <i class="fa-solid fa-print" style="font-size: 2rem; color: #6366f1; margin-bottom: 0.5rem;"></i>
+                <h5 style="margin: 0.25rem 0;">Export Manifest</h5>
+                <small style="color: var(--text-secondary); display:block; margin-bottom:0.75rem;">Download daily logs</small>
+                <a href="#" style="font-size:0.85rem; color:#0284c7; font-weight:bold; text-decoration:none;">Print Sheet →</a>
+            </div>
+        </div>
+
+        <!-- Active Live Scroller Tracking Feeds (Expanded to 8 Separate Active Nodes) -->
+        <h3 style="margin-bottom: 1rem;">Live Household Tracking Node Feeds</h3>
+        <div class="scroller-wrapper">
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&q=80&w=150"><div><h4>Juno (Labrador)</h4><span class="status-indicator status-active"></span> <small>Active Tracking</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&q=80&w=150"><div><h4>Elsa (Samoyed)</h4><span class="status-indicator status-active"></span> <small>At Spa Room</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=150"><div><h4>Ollie (Golden)</h4><span class="status-indicator status-active"></span> <small>Rest Cycle</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=150"><div><h4>Bella (Bulldog)</h4><span class="status-indicator"></span> <small>Offline Mode</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=150"><div><h4>Milo (Tabby)</h4><span class="status-indicator status-active"></span> <small>Indoor Play</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=150"><div><h4>Teddy (Corgi)</h4><span class="status-indicator status-active"></span> <small>Daily Walk</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1537151608828-ea2b117b6b86?auto=format&fit=crop&q=80&w=150"><div><h4>Coco (Pug)</h4><span class="status-indicator status-active"></span> <small>Feeding Bay</small></div></div>
+            <div class="scroller-card"><img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&q=80&w=150"><div><h4>Rocky (Boxer)</h4><span class="status-indicator"></span> <small>Checked Out</small></div></div>
+        </div>
+
+        <!-- Global Telemetry Card Arrays (Expanded to 12 Matrix Data Blocks) -->
+        <h3 style="margin: 2.5rem 0 1rem 0;">System Diagnostics Matrix</h3>
+        <div class="layout-3">
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-heart-pulse"></i></div><h4>Clinical Compliance</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">98.2% Vaccine Adherence Across Registered Pack.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-clock"></i></div><h4>Upcoming Appts</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">Next Session Scheduled for Tomorrow at 09:30 AM.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-utensils"></i></div><h4>Nutrition Delivery</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">8,400 Total Calories Dispatched & Logged Today.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-shield"></i></div><h4>Insurance Status</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">Active Tier-1 Medical Claims Coverage Enabled.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-route"></i></div><h4>Walk Track Logs</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">6.8 km Combined Walking Distance Recorded.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-wallet"></i></div><h4>Reward Balance</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">1,250 Marketplace Points Accrued & Redeemable.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-temperature-half"></i></div><h4>Ambient Safety</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">Facility temperature strictly controlled at 22°C.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-prescription-bottle-medical"></i></div><h4>Medication Alerts</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">0 critical prescription refills outstanding this week.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-id-card"></i></div><h4>Active Fleet Badges</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">12 distinct pet hardware profiles currently bound.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-server"></i></div><h4>Node Connectivity</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">All tracking nodes emitting clean telemetry signals.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-droplet"></i></div><h4>Hydration Levels</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">Automated clean water filters reported at 100% capacity.</p></div>
+            <div class="telemetry-card"><div class="telemetry-icon"><i class="fa-solid fa-hospital-user"></i></div><h4>Staff Availability</h4><p style="color:var(--text-secondary); margin-top:0.5rem;">4 Senior Veterinarians and 6 Groomers verified on duty.</p></div>
+        </div>
+
+        <!-- Real-time Diagnostics Table Section (Expanded to 7 Live Records) -->
+        <h3 style="margin: 2.5rem 0 1rem 0;">Real-time Facility Check-in & Queue Diagnostics</h3>
+        <div class="table-box">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Session ID</th>
+                        <th>Pet Name</th>
+                        <th>Assigned Bay / Professional</th>
+                        <th>Queue Strategy</th>
+                        <th>System State</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#PC-9901</td>
+                        <td><strong>Juno</strong></td>
+                        <td>Dr. Sarah Jenkins (Exam Room A)</td>
+                        <td>Priority Diagnostics Run</td>
+                        <td><span class="badge badge-good" style="background:#dcfce7; color:#15803d; padding:4px 8px; border-radius:4px; font-size:0.85rem;">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9902</td>
+                        <td><strong>Elsa</strong></td>
+                        <td>Spa Hydro-Bath Station 3</td>
+                        <td>Standard Aesthetic Grooming</td>
+                        <td><span class="badge badge-good" style="background:#dcfce7; color:#15803d; padding:4px 8px; border-radius:4px; font-size:0.85rem;">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9903</td>
+                        <td><strong>Ollie</strong></td>
+                        <td>Recovery Solarium Ward B</td>
+                        <td>Post-Treatment Rest Cycle</td>
+                        <td><span class="badge badge-good" style="background:#dcfce7; color:#15803d; padding:4px 8px; border-radius:4px; font-size:0.85rem;">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9904</td>
+                        <td><strong>Milo</strong></td>
+                        <td>Feline Boarding Loft 4</td>
+                        <td>Dietary Observation Audit</td>
+                        <td><span class="badge badge-alert" style="background:#fef3c7; color:#b45309; padding:4px 8px; border-radius:4px; font-size:0.85rem;">Awaiting Intake</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9905</td>
+                        <td><strong>Teddy</strong></td>
+                        <td>Dr. Marcus Vance (Cardio Wing)</td>
+                        <td>Routine Genetic Evaluation</td>
+                        <td><span class="badge badge-alert" style="background:#fef3c7; color:#b45309; padding:4px 8px; border-radius:4px; font-size:0.85rem;">Awaiting Intake</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9906</td>
+                        <td><strong>Coco</strong></td>
+                        <td>Nutritional Feed Hub Alpha</td>
+                        <td>Allergen-Free Meal Check</td>
+                        <td><span class="badge badge-good" style="background:#dcfce7; color:#15803d; padding:4px 8px; border-radius:4px; font-size:0.85rem;">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td>#PC-9907</td>
+                        <td><strong>Rocky</strong></td>
+                        <td>Main Departure Terminal</td>
+                        <td>Final Flight Release Paperwork</td>
+                        <td><span class="badge badge-complete" style="background:#e2e8f0; color:#475569; padding:4px 8px; border-radius:4px; font-size:0.85rem;">Dispatched</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-wrap">
+            <div class="footer-col"><h3><i class="fa-solid fa-shield-dog"></i> Paws & Claws</h3><p>Enterprise-grade health, clinical monitoring, beauty diagnostics, and custom automated tracking infrastructure for modern domestic pets.</p></div>
+            <div class="footer-col"><h4>Navigation Core</h4><ul><li><a href="index.html">Dashboard Portal</a></li><li><a href="profiles.html">Profile Index</a></li></ul></div>
+            <div class="footer-col"><h4>Data Systems</h4><ul><li><a href="records.html">Clinical Records</a></li><li><a href="bookings.html">Booking Database</a></li></ul></div>
+            <div class="footer-col"><h4>Secure Network</h4><p>Encryption active. Linked to regional emergency veterinary networks.</p><div class="footer-social"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a></div></div>
+        </div>
+        <div class="footer-sub"><p>&copy; 2026 Paws & Claws System Architecture. All Rights Reserved.</p></div>
+    </footer>
+</body>\
+
+</html>
